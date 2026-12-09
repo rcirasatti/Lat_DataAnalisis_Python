@@ -1,24 +1,37 @@
-# 📊 Analisis Data dengan Python
+# Latihan Analisis Data dengan Python — Dicoding Collection
 
-Analisis data dilakukan menggunakan **Jupyter Notebook**.  
-**📂 File:** `sample.ipynb`
+Latihan proses analisis data menggunakan dataset penjualan fiktif **Dicoding Collection** (pelanggan, pesanan, produk, dan penjualan), dilengkapi dashboard **Streamlit**.
 
-## ⚙️ Instalasi Streamlit  
-Pastikan **Streamlit** sudah terinstal sebelum menjalankan dashboard:  
-```sh
-pip install streamlit
+## Tahapan Analisis
+
+1. **Gathering data** — memuat tabel `customers`, `orders`, `products`, dan `sales`.
+2. **Assessing data** — memeriksa tipe data, missing value, duplikasi, dan nilai tidak akurat.
+3. **Cleaning data** — menghapus duplikasi, imputasi missing value, memperbaiki nilai tidak akurat dan tipe data tanggal.
+4. **Exploratory data analysis** — demografi pelanggan, waktu pengiriman, status pelanggan aktif, serta performa produk.
+
+## Temuan
+
+- Terdapat **1.001 pelanggan** berusia 20–80 tahun (rata-rata ±50 tahun).
+- Rata-rata waktu pengiriman **14 hari** (minimum 1 hari, maksimum 27 hari).
+- **Trousers** adalah tipe produk yang paling laris, sedangkan **Jacket** menyumbang revenue terbesar.
+- Produk **Denim** paling laris sekaligus penyumbang revenue terbanyak.
+
+## Struktur Proyek
+
+```
+.
+├── simple.ipynb     # notebook data wrangling dan EDA
+├── all_data.csv     # data gabungan hasil cleaning
+└── dashboard.py     # dashboard Streamlit
 ```
 
-## 🖥️ Mengaktifkan Virtual Environment (venv)  
-Sebelum menjalankan aplikasi, aktifkan **virtual environment**  
+## Menjalankan Dashboard
 
-🔹 **Windows (Command Prompt):**  
-```sh
-venv\Scripts\activate
-```
-
-## 🚀 Menjalankan Streamlit  
-Setelah **virtual environment** aktif, jalankan perintah berikut untuk memulai **dashboard**:  
-```sh
+```bash
+pip install pandas matplotlib seaborn streamlit babel
 streamlit run dashboard.py
 ```
+
+## Tech Stack
+
+Python · pandas · matplotlib · seaborn · Streamlit · Jupyter Notebook
